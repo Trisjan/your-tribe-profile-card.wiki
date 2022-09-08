@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 06-09-2022:
 
-Vandaag kregen wij een college over de basics van CSS. Na de workshop kregen wij als opdracht om verder te werken aan onze visitekaartjes en onze vooral te focussen op het CSS gedeelte ervan. Wat dat inhoud is dat we onze visitekaartje dus moesten stylen met CSS. Eerst moesten we een schets op papier zetten met de elementen die ziet op je visitekaartje: 
+Vandaag kregen wij een college over de basics van CSS. Na de workshop kregen wij als opdracht om verder te werken aan onze visitekaartjes en onze vooral te focussen op het CSS gedeelte ervan. Wat dat inhoud is dat we onze visitekaartje dus moesten stylen met CSS. Eerst moesten we een breakdownschets op papier zetten met de elementen die ziet op je visitekaartje: 
 ![breakdownschets](https://user-images.githubusercontent.com/74552944/189221987-9f23ccde-43ac-4938-a230-fa1c293fa64d.png)
 
 " je in de wiki van van je visistekaartje repository minimaal 2 CSS selectoren en 2 CSS properties hebt uitgelegd":
