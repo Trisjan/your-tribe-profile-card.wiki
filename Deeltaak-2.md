@@ -4,7 +4,7 @@ Vandaag kregen we een college over visuele hierarchie. Hierin leerden wij hoe je
 * **Grootte**
 * **Kleur**
 * **Witruimte**
-* **Positionering **
+* **Positionering**
 
 Dit zijn de 4 punten waar wij ook mee moesten oefenen vandaag na de college. We moesten (minimaal) 8 verschillende schetsen maken van visitekaartjes en op alle schetsen de 4 manieren van visuele hierarchie toepassen. Hier zijn mijn schetsen:
 
