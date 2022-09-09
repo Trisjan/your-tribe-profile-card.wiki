@@ -35,3 +35,9 @@ Bij deze schetsen was het idee om het een minimalistische look mee te geven. Hee
 8.
 ![image](https://user-images.githubusercontent.com/74552944/189311202-623e70f6-12e3-48d4-85bf-d5f41110cd1b.png)
 (Ook mijn ontwerp geworden van mijn versie 2) Dit is mijn favoriet. Het is simpel. Alles gecentreerd en duidelijk. Gebruik gemaakt van verschillende groottes om. Mijn naam en foto zijn de main focus van mijn visitekaart. Deze zijn extra groot gemaakt. Ik heb contrast gegeven door overige info onderaan een kleur te geven. Er is veel whitespacing dus dat maakt het kaartje niet te druk.
+
+### Tips
+Maak gebruik van meer whitespace
+
+### Tops
+Mooie minimalistische look bij 8 en 6 en 7
