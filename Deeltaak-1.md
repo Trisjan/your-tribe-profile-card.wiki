@@ -5,5 +5,6 @@ Vandaag kregen wij een college over de basics van CSS. Na de workshop kregen wij
 
 ## Opdracht
 
-"De opdracht is done als je in de wiki van van je visistekaartje repository minimaal 2 CSS selectoren en 2 CSS properties hebt uitgelegd":
+**"De opdracht is done als je in de wiki van van je visistekaartje repository minimaal 2 CSS selectoren en 2 CSS properties hebt uitgelegd":**
+
 2 CSS selectoren die in mijn visitekaartje voorkomen zijn h1 & img. De selectoren in CSS verwijzen naar de h1 tag in HTML en de img tag in HTML. Wat je dan kan doen is properties geven aan deze tags doormiddel van hun selectoren in de CSS code. Ik heb bijvoorbeeld de properties "height: 20px;" & "width: 20px;" gebruikt bij de img selector. De property height zorgt ervoor dat ik een height kan instellen van de img in de html en de property width zorgt ervoor dat ik kan vertellen hoe wijd de img in de html mag zijn.
